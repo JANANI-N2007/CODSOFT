@@ -62,6 +62,8 @@ This project uses the [Genre Classification Dataset IMDb](https://www.kaggle.com
 
 ## How to Run the Project
 
+### Option 1: Jupyter Notebook (For Training and Evaluation)
+
 1. Ensure you have completed the installation steps and placed the dataset in the `dataset/` folder.
 2. Start Jupyter Notebook:
    ```bash
@@ -69,6 +71,29 @@ This project uses the [Genre Classification Dataset IMDb](https://www.kaggle.com
    ```
 3. Open `movie_genre_classification.ipynb`.
 4. Run the cells sequentially from start to finish.
+
+### Option 2: Web Application (For Genre Prediction)
+
+**For Users:** If you just want to predict movie genres without training the model:
+
+1. Ensure you have completed the installation steps.
+2. The trained model files (`model.pkl` and `vectorizer.pkl`) should already exist in the project directory.
+3. Run the web application:
+   ```bash
+   python app.py
+   ```
+4. Open your browser and go to: `http://localhost:5000`
+5. Enter a movie plot description and click "Predict Genre" to get the prediction.
+
+**For Developers:** If you need to retrain the model:
+
+1. Ensure the dataset is in the `dataset/` folder.
+2. Run the model training script:
+   ```bash
+   python save_model.py
+   ```
+3. This will create `model.pkl` and `vectorizer.pkl` files.
+4. Then run the web application as shown above.
 
 ## Output
 
